@@ -1,11 +1,11 @@
 {
-  "version": "0.43.8",
+  "version": "0.43.9",
   "packages": [
     {
-      "name": "fly-browser-bin-0.43.8-1.x86_64.rpm",
-      "url": "https://github.com/Arzuparreta/fly-browser/releases/download/linux-repository/fly-browser-bin-0.43.8-1.x86_64.rpm",
-      "sha256": "9876f74adf72c1dc6806c463c1e4cf3417a414ef3e49fa3bed45d504c283f55a",
-      "size": 222579475
+      "name": "fly-browser-bin-0.43.9-1.x86_64.rpm",
+      "url": "https://github.com/Arzuparreta/fly-browser/releases/download/linux-repository/fly-browser-bin-0.43.9-1.x86_64.rpm",
+      "sha256": "55b714f6806184448f80a9f577b7b440c513997241e6c30646310db14af5efee",
+      "size": 222671761
     }
   ]
 }
